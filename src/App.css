@@ -1,0 +1,34 @@
+.login {
+  height: 300px;
+  width: 300px;
+  background-color: orange;
+  margin-left: 40%;
+  margin-top: 30%;
+  padding-left: 70px;
+  padding-top: 40px;
+}
+.register {
+  background-color: orange;
+  width: 250px;
+  margin-left: 40%;
+  margin-top: 30%;
+  padding-left: 70px;
+  padding-top: 40px;
+}
+.img1 {
+  /* margin-top: -20px; */
+  margin-left: -70px;
+  height: 80px;
+}
+.img2 {
+  height: 80px;
+}
+.imgs {
+  display: flex;
+  justify-content: center;
+  gap: 190px;
+  margin-top: -20px;
+}
+.pass {
+  /* margin-bottom: 8px; */
+}
